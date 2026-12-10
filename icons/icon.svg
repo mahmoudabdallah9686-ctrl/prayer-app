@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="مواقيت الصلاة">
+  <defs>
+    <mask id="crescent">
+      <rect width="512" height="512" fill="#000"/>
+      <circle cx="262" cy="248" r="52" fill="#fff"/>
+      <circle cx="284" cy="234" r="48" fill="#000"/>
+    </mask>
+  </defs>
+  <rect width="512" height="512" fill="#14413c"/>
+  <g fill="none" stroke="#f0e4d0" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M152 400 V232 C152 172 200 120 258 120 C316 120 372 172 372 232 V400"/>
+    <path d="M152 400 L258 120"/>
+    <path d="M152 232 C150 190 178 146 214 126"/>
+  </g>
+  <rect width="512" height="512" fill="#f0e4d0" mask="url(#crescent)"/>
+</svg>
