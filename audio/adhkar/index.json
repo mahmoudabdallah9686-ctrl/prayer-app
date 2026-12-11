@@ -1,0 +1,82 @@
+{
+ "credit": {
+  "reciter": "محمد جمعة",
+  "project": "OpenDua",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://opendua.org/licence/audio"
+ },
+ "recordings": [
+  {
+   "id": "OD-053",
+   "cards": [
+    "salawat-morning",
+    "salawat-evening"
+   ],
+   "parts": 3,
+   "bytes": 387534,
+   "sha256": "a5047e0b948a5feeb50b08c3f70b0490bd05cceeab55d1a8753da9b645aeecd7",
+   "durationSeconds": 64,
+   "format": "mp3 48kbps mono 24kHz"
+  },
+  {
+   "id": "OD-075",
+   "cards": [
+    "morning-76",
+    "evening-76"
+   ],
+   "parts": 3,
+   "bytes": 503022,
+   "sha256": "595042ba4a45b6e5758f65cb4d23f82aab54b367201d3c60d97b6a265ee3b799",
+   "durationSeconds": 84,
+   "format": "mp3 48kbps mono 24kHz"
+  },
+  {
+   "id": "OD-079",
+   "cards": [
+    "morning-80",
+    "evening-80"
+   ],
+   "parts": 2,
+   "bytes": 298542,
+   "sha256": "72b35e4a6414b19977b4ac6d4b2568f694346c9a3e88ca4c3d5cac8033bcaac9",
+   "durationSeconds": 50,
+   "format": "mp3 48kbps mono 24kHz"
+  },
+  {
+   "id": "OD-081-1",
+   "cards": [
+    "morning-82",
+    "evening-82"
+   ],
+   "parts": 1,
+   "bytes": 135968,
+   "sha256": "7e865a864a1bb3fccf03d7b1c16d67d589f6bd3a9ae2cc7323d4678d58d89d27",
+   "durationSeconds": 23,
+   "format": "mp3 48kbps mono 24kHz"
+  },
+  {
+   "id": "OD-085",
+   "cards": [
+    "morning-86",
+    "evening-86"
+   ],
+   "parts": 2,
+   "bytes": 219342,
+   "sha256": "8278c09272e305b3a4fe3624cf071b1f0ea13b0b0105df33fc0c224d60338c5b",
+   "durationSeconds": 36,
+   "format": "mp3 48kbps mono 24kHz"
+  },
+  {
+   "id": "OD-088",
+   "cards": [
+    "morning-89",
+    "evening-89"
+   ],
+   "parts": 1,
+   "bytes": 145614,
+   "sha256": "0191613b14097fb342b572c307a51463a2db73aabda480ebe8a2a9a9afee9c06",
+   "durationSeconds": 24,
+   "format": "mp3 48kbps mono 24kHz"
+  }
+ ]
+}
